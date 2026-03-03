@@ -1,0 +1,1 @@
+ "Este ficheiro foi criado pela Pessoa B para testar permissões."
